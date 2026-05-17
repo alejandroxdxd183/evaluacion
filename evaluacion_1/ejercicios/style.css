@@ -1,0 +1,66 @@
+body{
+    font-family: Arial;
+    background: #dfe6e9;
+}
+
+.container{
+    width: 500px;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+h1{
+    text-align: center;
+}
+
+input,
+select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #0984e3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0652DD;
+}
+
+.checks{
+    margin-top: 15px;
+}
+
+#mensaje{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#mensajeFecha{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+img{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.botones{
+    margin-top: 20px;
+}
